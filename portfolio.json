@@ -562,6 +562,15 @@
       "display_name": "zurich-opendata-mcp",
       "repository": "https://github.com/malkreide/zurich-opendata-mcp",
       "pypi_dist": "zurich-opendata-mcp",
+      "mcp_spec_version": "2026-07-28",
+      "mcp_spec_version_scope": "Modern HTTP per-request envelope; local integration target, not the protocol baseline of historical audits or legacy initialize handshakes.",
+      "mcp_spec_version_evidence": {
+        "checked_at": "2026-12-02",
+        "target_commit": "a3e3f642bc79323c3f6ebb15e3fb1258bba01833",
+        "observed_sdk": "mcp==2.3.0",
+        "declared_source": "https://github.com/malkreide/zurich-opendata-mcp/blob/a3e3f642bc79323c3f6ebb15e3fb1258bba01833/pyproject.toml#L35-L43",
+        "local_run_record": "https://github.com/malkreide/mcp-continuous-auditor/blob/d1584af857e41d63631707ce579c6404620ca654/docs/probes/runs/2026-12-02-zurich-local.md"
+      },
       "start_event": null,
       "start_event_status": "silent",
       "category": "Statistics & Geodata",
